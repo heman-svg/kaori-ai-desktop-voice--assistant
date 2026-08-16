@@ -1,0 +1,17 @@
+# Environment variables & Secrets
+.env
+config/.env
+
+# Local data & user notes
+config/notes.json
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Models & downloaded weights
+models/piper/*.onnx
+models/piper/*.json
+.cache/

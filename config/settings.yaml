@@ -1,0 +1,59 @@
+home_assistant:
+  enabled: false
+  url: "http://homeassistant.local:8123"
+  token: ""
+
+user:
+  name: "Sir"
+  wake_word: "hey jarvis"
+  
+stt:
+  model_size: "base"
+  device: "cpu"
+  # Real-time streaming transcription
+  streaming:
+    enabled: true            # false = batch transcribe after recording ends
+    update_interval: 1.0     # seconds between partial transcription updates
+    min_confidence: 0.4      # discard partial segments below this avg_logprob
+
+
+# Voice Activity Detection — controls smart recording after wake word
+vad:
+  enabled: true              # false = revert to fixed 4-second recording
+  silence_timeout: 1.5       # seconds of silence before auto-stop
+  speech_threshold: 0.5      # Silero probability threshold (0.0-1.0)
+  max_recording_duration: 30 # safety cap in seconds
+  min_recording_duration: 0.5 # minimum seconds to capture
+
+# Continuous Conversation — stay active after responding for follow-up commands
+continuous_conversation:
+  enabled: true               # false = require wake word for every command
+  active_timeout: 5.0         # seconds to wait for follow-up speech before sleeping
+  max_consecutive_commands: 10 # cap per session to prevent runaway loops
+  extend_on_interaction: true  # reset timeout after each successful interaction
+
+tts:
+  engine: "piper"             # "piper" (neural, natural) or "pyttsx3" (legacy)
+  volume: 1.0                 # output volume 0.0-1.0
+  rate: 175                   # pyttsx3 speech rate (legacy only)
+  # Piper neural TTS settings (used when engine = "piper")
+  piper:
+    voice: "en_US-amy-medium"   # voice model name (auto-downloaded on first run)
+    speaker_id: null            # for multi-speaker models (null = default)
+    length_scale: 1.0           # speech speed: <1.0 = faster, >1.0 = slower
+    noise_scale: 0.667          # voice variation / expressiveness
+    noise_w: 0.8                # phoneme width noise
+    sentence_silence: 0.3       # pause between sentences (seconds)
+    data_dir: null              # null = auto (jarvis/models/piper/)
+
+# AI Backend — powers general knowledge and conversation
+ai:
+  primary: "gemini"             # "gemini", "ollama", or "none"
+  fallback: "ollama"            # tried when primary fails (or "none")
+  max_tokens: 150               # keep responses voice-friendly (concise)
+  gemini:
+    model: "gemini-3.6-flash"
+    api_key_env: "GEMINI_API_KEY"  # environment variable name (set in .env)
+  ollama:
+    url: "http://localhost:11434"
+    model: "llama3.2:3b"

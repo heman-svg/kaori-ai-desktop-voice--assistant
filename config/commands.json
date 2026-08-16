@@ -1,0 +1,109 @@
+{
+    "hello": {
+        "action": "speak",
+        "target": "Hello! I'm Kaori! Let's make today a masterpiece!",
+        "confirmation": "Hi there!"
+    },
+    "open chrome": {
+        "action": "launch_app",
+        "target": "chrome.exe",
+        "confirmation": "Opening Chrome! Let's explore the world!"
+    },
+    "open chrome and search youtube": {
+        "action": "launch_app",
+        "target": "https://www.youtube.com",
+        "confirmation": "Opening YouTube, let's find a good tune!"
+    },
+    "open youtube": {
+        "action": "launch_app",
+        "target": "https://www.youtube.com",
+        "confirmation": "Opening YouTube, sir."
+    },
+    "open chatgpt": {
+        "action": "launch_app",
+        "target": "https://chat.openai.com",
+        "confirmation": "Opening ChatGPT, sir."
+    },
+    "open claude": {
+        "action": "launch_app",
+        "target": "https://claude.ai",
+        "confirmation": "Opening Claude, sir."
+    },
+    "open whatsapp": {
+        "action": "launch_app",
+        "target": "https://web.whatsapp.com",
+        "confirmation": "Opening WhatsApp, sir."
+    },
+    "open notepad": {
+        "action": "launch_app",
+        "target": "notepad.exe",
+        "confirmation": "Opening Notepad. Time to write some beautiful notes!"
+    },
+    "what time is it": {
+        "action": "speak_time",
+        "target": "The time is {time}. Every second is a gift!",
+        "confirmation": "Checking the clock..."
+    },
+    "lock the screen": {
+        "action": "lock_pc",
+        "confirmation": "Locking the stage! See you soon!"
+    },
+    "volume up": {
+        "action": "volume_control",
+        "target": "up",
+        "confirmation": "Turning it up! Can you hear the music?"
+    },
+    "volume down": {
+        "action": "volume_control",
+        "target": "down",
+        "confirmation": "Lowering the volume for a softer melody."
+    },
+    "mute": {
+        "action": "volume_control",
+        "target": "mute",
+        "confirmation": "Silence... for a dramatic pause."
+    },
+    "unmute": {
+        "action": "volume_control",
+        "target": "unmute",
+        "confirmation": "And the music returns!"
+    },
+    "brightness up": {
+        "action": "brightness_control",
+        "target": "up",
+        "confirmation": "Brightening the stage!"
+    },
+    "brightness down": {
+        "action": "brightness_control",
+        "target": "down",
+        "confirmation": "Dimming the lights."
+    },
+    "take a screenshot": {
+        "action": "screenshot",
+        "confirmation": "Snapshot captured!"
+    },
+    "list processes": {
+        "action": "list_processes",
+        "confirmation": "Checking the performers..."
+    },
+    "close window": {
+        "action": "close_window",
+        "confirmation": "Closing that window!"
+    },
+    "read my notes": {
+        "action": "read_notes",
+        "confirmation": "Reading your music sheets..."
+    },
+    "stop": {
+        "action": "stop_listening",
+        "confirmation": "Standing by, sir."
+    },
+    "stop listening": {
+        "action": "stop_listening",
+        "confirmation": "Standing by, sir."
+    },
+    "shut up": {
+        "action": "stop_speaking",
+        "confirmation": ""
+    }
+}
